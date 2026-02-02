@@ -1,0 +1,299 @@
+fileFormatVersion: 2
+guid: a2a6410e0df0476488d474ab83f995d2
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u4E0B\u8E22\u811A"
+    second: {fileID: 2100000, guid: aef1595f65a4473419b1825b30a92310, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u4E0B\u8E22\u811A2"
+    second: {fileID: 2100000, guid: 77bbcc4fa5a9f524f8391a01c3a97be4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u4E66\u76AE"
+    second: {fileID: 2100000, guid: 187cc1491c11bf44cad7a355e72ae37b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u4E66\u9875"
+    second: {fileID: 2100000, guid: 58c4bf47f7e183e48a342f34502155e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u53F0\u5B50"
+    second: {fileID: 2100000, guid: 6203116600af977469727aca890562ee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u53F0\u5B502"
+    second: {fileID: 2100000, guid: 2ce007a2946d17548a4a515f2a128c57, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u5899"
+    second: {fileID: 2100000, guid: 2cddc0a363bdf6c4a9503ffe0578fe3e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u5C0F\u5750\u57AB"
+    second: {fileID: 2100000, guid: b918552264dac134d835759c6441b986, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u6750\u8D28"
+    second: {fileID: 2100000, guid: f7bd2f1672931d74f8c828f7e77d8274, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u6750\u8D28.001"
+    second: {fileID: 2100000, guid: fc42b3ff003cb5143a19edd07a7acd19, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u6750\u8D28.002"
+    second: {fileID: 2100000, guid: f9dd7105a4a2afa46973be69d49a6b56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u6750\u8D28.003"
+    second: {fileID: 2100000, guid: 6aa0178e7580f5448be76a5ae04fe45c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u6750\u8D28.004"
+    second: {fileID: 2100000, guid: c25aa335ee104334eb368e6c13719a7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u793C\u670D"
+    second: {fileID: 2100000, guid: f75cb3fd5e9b4614b86139ec2488f791, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u793C\u670D2"
+    second: {fileID: 2100000, guid: 4ff3dd7b49872284486af5747713f595, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u793C\u670D3"
+    second: {fileID: 2100000, guid: 6d1ea6a7e53482a44882e639d9d8875f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u8863\u6491"
+    second: {fileID: 2100000, guid: 556f40cc155166c4086b1ab540dd0587, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u9694\u65AD"
+    second: {fileID: 2100000, guid: 3135835663dc9434996f4efb4963dac8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "\u9694\u65AD2"
+    second: {fileID: 2100000, guid: 49411c6b3d4121942bec83a0a41d03c9, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u4E0B\u8E22\u811ABAKE"
+    second: {fileID: 2800000, guid: 7e748ae54d274df4f802425e07ad446e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u4E66\u76AEBAKE"
+    second: {fileID: 2800000, guid: 34b7c61bd56ca094fa66cd0e6c90daf1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u4E66\u9875BAKE"
+    second: {fileID: 2800000, guid: 1120ab48ed8984e4680bb738c0fb08e2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u53F0\u5B502BAKE"
+    second: {fileID: 2800000, guid: d851939b8397a1b479936f1bd18cb4e2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5730\u677FBAKE"
+    second: {fileID: 2800000, guid: 318b45dd500e4e4459e4504bd3392a1f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5750\u57ABBAKE"
+    second: {fileID: 2800000, guid: a392327bf8fd2c54cb344e707c3a941c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5899BAKE"
+    second: {fileID: 2800000, guid: 3b14cc54a022e3d41ad2a6403daf3173, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5C0F\u684C\u5B50BAKE"
+    second: {fileID: 2800000, guid: ba9dfd1c54399f444818cde9f4ac5181, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5C0F\u81EA\u79F0"
+    second: {fileID: 2800000, guid: 67056544cdea73546857556e3e1b0c3b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5E18\u5B50BAKE"
+    second: {fileID: 2800000, guid: aac08963386ea61429141ccaac51210e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5E18\u5B50\u6263BAKE"
+    second: {fileID: 2800000, guid: da258cb91e026cd4184b3dfa3aff22c6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u5E18\u5B50\u6491BAKE"
+    second: {fileID: 2800000, guid: cedece73dd334f84a8721b7e07ba29e3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u793C\u670D2BAKE"
+    second: {fileID: 2800000, guid: eeb6a22199bf50546a3c3206243181cc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u793C\u670D3BAKE"
+    second: {fileID: 2800000, guid: ca7093debdedf3e47a1faf23614d3269, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u793C\u670DBAKE"
+    second: {fileID: 2800000, guid: 7fc28ff9135149f4ab230c852602e041, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u8863\u670D\u67B6BAKE"
+    second: {fileID: 2800000, guid: 9c1115cee153b2f4fa8c34b7dafc5091, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u9694\u65AD1BAKE"
+    second: {fileID: 2800000, guid: 443dbcf8ce50c854eb58510401f43040, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u9694\u65AD2BAKE"
+    second: {fileID: 2800000, guid: c609c4864492f774a90506a7bc81f566, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: "\u9694\u65AD\u4E0B\u8E22\u811ABAKE.001"
+    second: {fileID: 2800000, guid: 708ab1263e406a64d9823b6f9cb6d899, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
